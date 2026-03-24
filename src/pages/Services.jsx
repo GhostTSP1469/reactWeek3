@@ -5,7 +5,7 @@ export default function Services() {
   return (
     <>
       <ServicesHero />
-      <ServicesGrid />
+      <ServicesGrid />   
     </>
   );
 }
